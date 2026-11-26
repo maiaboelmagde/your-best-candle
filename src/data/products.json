@@ -1,0 +1,96 @@
+[
+  {
+    "id": "p1", "slug": "sample-rose-flower-candle",
+    "name": { "en": "[SAMPLE] Rose Flower Candle", "ar": "[عينة] شمعة الورد" },
+    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
+    "category": "flower", "price": 100,
+    "images": ["/images/placeholder.svg"],
+    "colors": [
+      { "id": "pink", "name": { "en": "Pink", "ar": "وردي" }, "hex": "#FFB6C5" },
+      { "id": "lavender", "name": { "en": "Lavender", "ar": "لافندر" }, "hex": "#C9B6F5" }
+    ],
+    "scents": [
+      { "id": "vanilla", "name": { "en": "Vanilla", "ar": "فانيليا" } },
+      { "id": "rose", "name": { "en": "Rose", "ar": "ورد" } }
+    ],
+    "dimensions": "8 x 8 cm", "weight": "120 g",
+    "inStock": true, "featured": true, "isNew": false,
+    "customizable": false, "supportsName": false, "createdAt": "2026-10-01"
+  },
+  {
+    "id": "p2", "slug": "sample-decor-candle",
+    "name": { "en": "[SAMPLE] Decorative Candle", "ar": "[عينة] شمعة ديكور" },
+    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
+    "category": "decorative", "price": 80,
+    "images": ["/images/placeholder.svg"],
+    "colors": [
+      { "id": "mint", "name": { "en": "Mint", "ar": "نعناعي" }, "hex": "#BCE8D2" },
+      { "id": "peach", "name": { "en": "Peach", "ar": "خوخي" }, "hex": "#FFAD91" }
+    ],
+    "scents": [],
+    "dimensions": "6 x 10 cm", "weight": "90 g",
+    "inStock": true, "featured": true, "isNew": true,
+    "customizable": false, "supportsName": false, "createdAt": "2026-11-10"
+  },
+  {
+    "id": "p3", "slug": "sample-scented-jar",
+    "name": { "en": "[SAMPLE] Scented Jar Candle", "ar": "[عينة] شمعة جار معطرة" },
+    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
+    "category": "jar", "price": 150,
+    "images": ["/images/placeholder.svg"],
+    "colors": [],
+    "scents": [
+      { "id": "vanilla", "name": { "en": "Vanilla", "ar": "فانيليا" } },
+      { "id": "lavender", "name": { "en": "Lavender", "ar": "لافندر" } },
+      { "id": "coffee", "name": { "en": "Coffee", "ar": "قهوة" } }
+    ],
+    "dimensions": "7 x 8 cm", "weight": "200 g",
+    "inStock": true, "featured": true, "isNew": false,
+    "customizable": false, "supportsName": false, "createdAt": "2026-09-15"
+  },
+  {
+    "id": "p4", "slug": "sample-bubble-candle",
+    "name": { "en": "[SAMPLE] Bubble Candle", "ar": "[عينة] شمعة فقاعات" },
+    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
+    "category": "bubble", "price": 90,
+    "images": ["/images/placeholder.svg"],
+    "colors": [
+      { "id": "candy", "name": { "en": "Candy Pink", "ar": "وردي" }, "hex": "#FFB6C5" },
+      { "id": "butter", "name": { "en": "Butter Yellow", "ar": "أصفر" }, "hex": "#FFF0C9" }
+    ],
+    "scents": [],
+    "dimensions": "7 x 7 cm", "weight": "100 g",
+    "inStock": false, "featured": false, "isNew": true,
+    "customizable": false, "supportsName": false, "createdAt": "2026-11-20"
+  },
+  {
+    "id": "p5", "slug": "sample-custom-candle",
+    "name": { "en": "[SAMPLE] Custom Name Candle", "ar": "[عينة] شمعة بالاسم" },
+    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
+    "category": "customized", "price": 130,
+    "images": ["/images/placeholder.svg"],
+    "colors": [
+      { "id": "lavender", "name": { "en": "Lavender", "ar": "لافندر" }, "hex": "#C9B6F5" },
+      { "id": "pink", "name": { "en": "Pink", "ar": "وردي" }, "hex": "#FFB6C5" }
+    ],
+    "scents": [{ "id": "vanilla", "name": { "en": "Vanilla", "ar": "فانيليا" } }],
+    "dimensions": "8 x 8 cm", "weight": "150 g",
+    "inStock": true, "featured": false, "isNew": false,
+    "customizable": true, "supportsName": true, "createdAt": "2026-10-20"
+  },
+  {
+    "id": "p6", "slug": "sample-gift-box",
+    "name": { "en": "[SAMPLE] Happy Gift Box", "ar": "[عينة] بوكس هدية" },
+    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
+    "category": "gift-box", "price": 250,
+    "images": ["/images/placeholder.svg"],
+    "colors": [
+      { "id": "mint", "name": { "en": "Mint", "ar": "نعناعي" }, "hex": "#BCE8D2" },
+      { "id": "peach", "name": { "en": "Peach", "ar": "خوخي" }, "hex": "#FFAD91" }
+    ],
+    "scents": [{ "id": "vanilla", "name": { "en": "Vanilla", "ar": "فانيليا" } }],
+    "dimensions": "20 x 15 x 10 cm", "weight": "500 g",
+    "inStock": true, "featured": true, "isNew": true,
+    "customizable": true, "supportsName": false, "createdAt": "2026-11-18"
+  }
+]

@@ -1,0 +1,26 @@
+// All data access goes through this file. 
+//Components never import the JSON directly. When a REST API arrives later, only this file changes.
+import productsData from '../data/products.json'
+import categoriesData from '../data/categories.json'
+import faqsData from '../data/faqs.json'
+import type { Product, Category, FAQ } from '../types'
+
+const products = productsData as Product[]
+const categories = categoriesData as Category[]
+const faqs = faqsData as FAQ[]
+
+export const getProducts = () => products
+export const getCategories = () => categories
+export const getFaqs = () => faqs
+
+export const getProductBySlug = (slug: string) =>
+  products.find((p) => p.slug === slug)
+
+export const getFeaturedProducts = () => products.filter((p) => p.featured)
+
+export const getNewProducts = () => products.filter((p) => p.isNew)
+
+export const getRelatedProducts = (product: Product, limit = 4) =>
+  products
+    .filter((p) => p.category === product.category && p.id !== product.id)
+    .slice(0, limit)
