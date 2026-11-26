@@ -1,0 +1,41 @@
+{
+  "announcement": "Handmade with love in Tala, Menoufia",
+  "comingSoon": "This page is coming soon.",
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "gifts": "Gifts",
+    "customize": "Customize",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Cart",
+    "menu": "Menu",
+    "switchLang": "العربية"
+  },
+  "footer": {
+    "explore": "Explore",
+    "help": "Help",
+    "faq": "FAQ",
+    "candleCare": "Candle Care",
+    "shipping": "Shipping",
+    "returns": "Returns",
+    "follow": "Follow us",
+    "rights": "All rights reserved."
+  },
+  "pages": {
+    "home": "Home",
+    "shop": "Shop",
+    "product": "Product details",
+    "gifts": "Gifts",
+    "customize": "Customize your candle",
+    "cart": "Cart",
+    "checkout": "Checkout",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "candleCare": "Candle Care",
+    "shipping": "Shipping",
+    "returns": "Returns",
+    "notFound": "Page not found"
+  }
+}
