@@ -1,41 +1,65 @@
 {
-  "announcement": "Handmade with love in Tala, Menoufia",
-  "comingSoon": "This page is coming soon.",
-  "nav": {
-    "home": "Home",
-    "shop": "Shop",
-    "gifts": "Gifts",
-    "customize": "Customize",
-    "about": "About",
-    "contact": "Contact",
-    "cart": "Cart",
-    "menu": "Menu",
-    "switchLang": "العربية"
-  },
-  "footer": {
-    "explore": "Explore",
-    "help": "Help",
-    "faq": "FAQ",
-    "candleCare": "Candle Care",
-    "shipping": "Shipping",
-    "returns": "Returns",
-    "follow": "Follow us",
-    "rights": "All rights reserved."
-  },
-  "pages": {
-    "home": "Home",
-    "shop": "Shop",
-    "product": "Product details",
-    "gifts": "Gifts",
-    "customize": "Customize your candle",
-    "cart": "Cart",
-    "checkout": "Checkout",
-    "about": "About",
-    "contact": "Contact",
-    "faq": "FAQ",
-    "candleCare": "Candle Care",
-    "shipping": "Shipping",
-    "returns": "Returns",
-    "notFound": "Page not found"
-  }
+    "announcement": "Handmade with love in Tala, Menoufia",
+    "comingSoon": "This page is coming soon.",
+    "nav": {
+        "home": "Home",
+        "shop": "Shop",
+        "gifts": "Gifts",
+        "customize": "Customize",
+        "about": "About",
+        "contact": "Contact",
+        "cart": "Cart",
+        "menu": "Menu",
+        "switchLang": "العربية"
+    },
+    "footer": {
+        "explore": "Explore",
+        "help": "Help",
+        "faq": "FAQ",
+        "candleCare": "Candle Care",
+        "shipping": "Shipping",
+        "returns": "Returns",
+        "follow": "Follow us",
+        "rights": "All rights reserved."
+    },
+    "pages": {
+        "home": "Home",
+        "shop": "Shop",
+        "product": "Product details",
+        "gifts": "Gifts",
+        "customize": "Customize your candle",
+        "cart": "Cart",
+        "checkout": "Checkout",
+        "about": "About",
+        "contact": "Contact",
+        "faq": "FAQ",
+        "candleCare": "Candle Care",
+        "shipping": "Shipping",
+        "returns": "Returns",
+        "notFound": "Page not found"
+    },
+    "common": {
+        "currency": "EGP"
+    },
+    "shop": {
+        "title": "Shop",
+        "subtitle": "Handmade candles for every happy moment.",
+        "searchLabel": "Search products",
+        "searchPlaceholder": "Search for a candle...",
+        "all": "All",
+        "sortLabel": "Sort by",
+        "sort": {
+            "featured": "Featured first",
+            "newest": "Newest",
+            "priceAsc": "Price: low to high",
+            "priceDesc": "Price: high to low"
+        },
+        "results": "{{total}} products",
+        "new": "New",
+        "soldOut": "Sold out",
+        "viewDetails": "View product",
+        "emptyTitle": "No matching products",
+        "emptyBody": "Try a different search or pick another category.",
+        "clear": "Clear filters"
+    }
 }

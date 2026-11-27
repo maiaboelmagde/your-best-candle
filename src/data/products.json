@@ -1,96 +1,1580 @@
 [
   {
-    "id": "p1", "slug": "sample-rose-flower-candle",
-    "name": { "en": "[SAMPLE] Rose Flower Candle", "ar": "[عينة] شمعة الورد" },
-    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
-    "category": "flower", "price": 100,
-    "images": ["/images/placeholder.svg"],
-    "colors": [
-      { "id": "pink", "name": { "en": "Pink", "ar": "وردي" }, "hex": "#FFB6C5" },
-      { "id": "lavender", "name": { "en": "Lavender", "ar": "لافندر" }, "hex": "#C9B6F5" }
+    "id": "p1",
+    "slug": "daisy-flower-candle",
+    "name": {
+      "en": "Daisy Flower Candle",
+      "ar": "شمعة زهرة الأقحوان"
+    },
+    "description": {
+      "en": "A sweet daisy-shaped candle that adds a cheerful touch to shelves, bedside tables, and thoughtful little gifts.",
+      "ar": "شمعة بتصميم زهرة الأقحوان، تضيف لمسة مبهجة للرفوف والترابيزات الجانبية، وتناسب الهدايا البسيطة."
+    },
+    "category": "flower",
+    "price": 95,
+    "images": [
+      "/images/products/daisy-flower-candle-1.webp"
     ],
-    "scents": [
-      { "id": "vanilla", "name": { "en": "Vanilla", "ar": "فانيليا" } },
-      { "id": "rose", "name": { "en": "Rose", "ar": "ورد" } }
-    ],
-    "dimensions": "8 x 8 cm", "weight": "120 g",
-    "inStock": true, "featured": true, "isNew": false,
-    "customizable": false, "supportsName": false, "createdAt": "2026-10-01"
-  },
-  {
-    "id": "p2", "slug": "sample-decor-candle",
-    "name": { "en": "[SAMPLE] Decorative Candle", "ar": "[عينة] شمعة ديكور" },
-    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
-    "category": "decorative", "price": 80,
-    "images": ["/images/placeholder.svg"],
     "colors": [
-      { "id": "mint", "name": { "en": "Mint", "ar": "نعناعي" }, "hex": "#BCE8D2" },
-      { "id": "peach", "name": { "en": "Peach", "ar": "خوخي" }, "hex": "#FFAD91" }
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "white",
+        "name": {
+          "en": "White",
+          "ar": "أبيض"
+        },
+        "hex": "#FFFDF8"
+      }
     ],
     "scents": [],
-    "dimensions": "6 x 10 cm", "weight": "90 g",
-    "inStock": true, "featured": true, "isNew": true,
-    "customizable": false, "supportsName": false, "createdAt": "2026-11-10"
+    "dimensions": "7 x 7 cm",
+    "weight": "85 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-01"
   },
   {
-    "id": "p3", "slug": "sample-scented-jar",
-    "name": { "en": "[SAMPLE] Scented Jar Candle", "ar": "[عينة] شمعة جار معطرة" },
-    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
-    "category": "jar", "price": 150,
-    "images": ["/images/placeholder.svg"],
+    "id": "p2",
+    "slug": "tulip-bloom-candle",
+    "name": {
+      "en": "Tulip Bloom Candle",
+      "ar": "شمعة زهرة التوليب"
+    },
+    "description": {
+      "en": "Inspired by a blooming tulip, this petite candle makes a lovely accent for a cozy corner or a small gift.",
+      "ar": "مستوحاة من زهرة التوليب المتفتحة، شمعة صغيرة تضيف جمالًا لأي ركن وتصلح كهدية رقيقة."
+    },
+    "category": "flower",
+    "price": 110,
+    "images": [
+      "/images/products/tulip-bloom-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "peach",
+        "name": {
+          "en": "Peach",
+          "ar": "خوخي"
+        },
+        "hex": "#FFAD91"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "6 x 9 cm",
+    "weight": "95 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-03"
+  },
+  {
+    "id": "p3",
+    "slug": "rose-bud-candle",
+    "name": {
+      "en": "Rose Bud Candle",
+      "ar": "شمعة برعم الورد"
+    },
+    "description": {
+      "en": "A romantic rose-inspired design with delicate petal details. A lovely pick for birthdays and special moments.",
+      "ar": "تصميم مستوحى من برعم الورد بتفاصيل بتلات رقيقة، اختيار جميل لأعياد الميلاد والمناسبات."
+    },
+    "category": "flower",
+    "price": 105,
+    "images": [
+      "/images/products/rose-bud-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "red",
+        "name": {
+          "en": "Red",
+          "ar": "أحمر"
+        },
+        "hex": "#E86B75"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "7 x 7 cm",
+    "weight": "90 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-05"
+  },
+  {
+    "id": "p4",
+    "slug": "sunflower-candle",
+    "name": {
+      "en": "Little Sunflower Candle",
+      "ar": "شمعة عباد الشمس"
+    },
+    "description": {
+      "en": "Bring a little sunshine to your space with this cheerful sunflower-shaped decorative candle.",
+      "ar": "ضيفي شوية شمس وبهجة لمساحتك مع شمعة عباد الشمس ذات التصميم المميز."
+    },
+    "category": "flower",
+    "price": 115,
+    "images": [
+      "/images/products/sunflower-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      },
+      {
+        "id": "orange",
+        "name": {
+          "en": "Orange",
+          "ar": "برتقالي"
+        },
+        "hex": "#FF9B54"
+      }
+    ],
+    "scents": [],
+    "dimensions": "8 x 8 cm",
+    "weight": "100 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-11-12"
+  },
+  {
+    "id": "p5",
+    "slug": "blossom-trio-set",
+    "name": {
+      "en": "Blossom Trio Set",
+      "ar": "طقم ثلاث زهور"
+    },
+    "description": {
+      "en": "Three mini flower candles grouped together for an extra-cute display or a ready-to-give present.",
+      "ar": "ثلاث شموع صغيرة على شكل زهور، لتزيين ركنك المفضل أو تقديمها كهدية جاهزة."
+    },
+    "category": "flower",
+    "price": 220,
+    "images": [
+      "/images/products/blossom-trio-set-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "12 x 8 cm",
+    "weight": "210 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-11-18"
+  },
+  {
+    "id": "p6",
+    "slug": "twist-me-candle",
+    "name": {
+      "en": "Twist Me Candle",
+      "ar": "شمعة تويست"
+    },
+    "description": {
+      "en": "A playful twisted shape that looks lovely on a coffee table, bookshelf, or bedside table.",
+      "ar": "شمعة بتصميم ملتف ومبهج، مناسبة لطاولة القهوة أو المكتبة أو بجانب السرير."
+    },
+    "category": "decorative",
+    "price": 100,
+    "images": [
+      "/images/products/twist-me-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "5 x 12 cm",
+    "weight": "110 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-08"
+  },
+  {
+    "id": "p7",
+    "slug": "mini-shell-candle",
+    "name": {
+      "en": "Mini Shell Candle",
+      "ar": "شمعة الصدفة الصغيرة"
+    },
+    "description": {
+      "en": "A tiny shell-inspired accent with soft curves, perfect for styling trays and gift sets.",
+      "ar": "شمعة صغيرة مستوحاة من شكل الصدفة، بتفاصيل ناعمة تناسب تنسيق صواني الديكور وبوكسات الهدايا."
+    },
+    "category": "decorative",
+    "price": 75,
+    "images": [
+      "/images/products/mini-shell-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "peach",
+        "name": {
+          "en": "Peach",
+          "ar": "خوخي"
+        },
+        "hex": "#FFAD91"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      }
+    ],
+    "scents": [],
+    "dimensions": "6 x 5 cm",
+    "weight": "65 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-10"
+  },
+  {
+    "id": "p8",
+    "slug": "arch-sculpture-candle",
+    "name": {
+      "en": "Rainbow Arch Candle",
+      "ar": "شمعة قوس قزح"
+    },
+    "description": {
+      "en": "A cheerful arch-shaped candle that brings a pop of color to your favorite corner.",
+      "ar": "شمعة بتصميم قوس ملون يضيف لمسة مرحة ومميزة لركنك المفضل."
+    },
+    "category": "decorative",
+    "price": 125,
+    "images": [
+      "/images/products/arch-sculpture-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "rainbow",
+        "name": {
+          "en": "Rainbow",
+          "ar": "قوس قزح"
+        },
+        "hex": "#F3A6B8"
+      },
+      {
+        "id": "pastel",
+        "name": {
+          "en": "Pastel Mix",
+          "ar": "مزيج باستيل"
+        },
+        "hex": "#D9C8EF"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "8 x 10 cm",
+    "weight": "130 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-15"
+  },
+  {
+    "id": "p9",
+    "slug": "peony-sculpture-candle",
+    "name": {
+      "en": "Peony Sculpture Candle",
+      "ar": "شمعة البيوني"
+    },
+    "description": {
+      "en": "A sculptural statement piece inspired by soft floral forms. Made to be admired as decor.",
+      "ar": "قطعة ديكور بتصميم فني مستوحى من الزهور الناعمة، لتكون تفصيلة مميزة في المكان."
+    },
+    "category": "decorative",
+    "price": 145,
+    "images": [
+      "/images/products/peony-sculpture-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "8 x 8 cm",
+    "weight": "150 g",
+    "inStock": false,
+    "featured": false,
+    "isNew": true,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-11-21"
+  },
+  {
+    "id": "p10",
+    "slug": "cloud-nine-candle",
+    "name": {
+      "en": "Cloud Nine Candle",
+      "ar": "شمعة السحابة"
+    },
+    "description": {
+      "en": "A dreamy cloud-shaped candle for anyone who loves cute details and soft pastel decor.",
+      "ar": "شمعة بتصميم سحابة لطيف، لمحبي التفاصيل الكيوت والديكور بألوان الباستيل."
+    },
+    "category": "decorative",
+    "price": 90,
+    "images": [
+      "/images/products/cloud-nine-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "white",
+        "name": {
+          "en": "White",
+          "ar": "أبيض"
+        },
+        "hex": "#FFFDF8"
+      },
+      {
+        "id": "blue",
+        "name": {
+          "en": "Sky Blue",
+          "ar": "أزرق سماوي"
+        },
+        "hex": "#A9D8F2"
+      },
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "8 x 5 cm",
+    "weight": "90 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-22"
+  },
+  {
+    "id": "p11",
+    "slug": "vanilla-daydream-jar",
+    "name": {
+      "en": "Vanilla Daydream Jar",
+      "ar": "شمعة فانيليا"
+    },
+    "description": {
+      "en": "A cozy vanilla-scented jar candle for slow evenings, quiet reading time, and relaxed moments at home.",
+      "ar": "شمعة برائحة الفانيليا الدافئة، مناسبة للأمسيات الهادئة ووقت القراءة والاسترخاء في البيت."
+    },
+    "category": "jar",
+    "price": 165,
+    "images": [
+      "/images/products/vanilla-daydream-jar-1.webp"
+    ],
     "colors": [],
     "scents": [
-      { "id": "vanilla", "name": { "en": "Vanilla", "ar": "فانيليا" } },
-      { "id": "lavender", "name": { "en": "Lavender", "ar": "لافندر" } },
-      { "id": "coffee", "name": { "en": "Coffee", "ar": "قهوة" } }
+      {
+        "id": "vanilla",
+        "name": {
+          "en": "Vanilla",
+          "ar": "فانيليا"
+        }
+      }
     ],
-    "dimensions": "7 x 8 cm", "weight": "200 g",
-    "inStock": true, "featured": true, "isNew": false,
-    "customizable": false, "supportsName": false, "createdAt": "2026-09-15"
+    "dimensions": "7 x 8 cm",
+    "weight": "220 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-09-15"
   },
   {
-    "id": "p4", "slug": "sample-bubble-candle",
-    "name": { "en": "[SAMPLE] Bubble Candle", "ar": "[عينة] شمعة فقاعات" },
-    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
-    "category": "bubble", "price": 90,
-    "images": ["/images/placeholder.svg"],
+    "id": "p12",
+    "slug": "strawberry-mood-jar",
+    "name": {
+      "en": "Strawberry Mood Jar",
+      "ar": "شمعة الفراولة"
+    },
+    "description": {
+      "en": "A playful fruity-scented candle made for cheerful spaces and sweet everyday moments.",
+      "ar": "شمعة برائحة فاكهية مرحة، تضيف إحساسًا لطيفًا للمكان وللحظاتك اليومية."
+    },
+    "category": "jar",
+    "price": 175,
+    "images": [
+      "/images/products/strawberry-mood-jar-1.webp"
+    ],
+    "colors": [],
+    "scents": [
+      {
+        "id": "strawberry",
+        "name": {
+          "en": "Strawberry",
+          "ar": "فراولة"
+        }
+      }
+    ],
+    "dimensions": "7 x 8 cm",
+    "weight": "220 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-11-05"
+  },
+  {
+    "id": "p13",
+    "slug": "lavender-sleepy-time",
+    "name": {
+      "en": "Lavender Sleepy Time",
+      "ar": "شمعة اللافندر"
+    },
+    "description": {
+      "en": "A soft lavender-scented candle for a calm atmosphere during your evening wind-down routine.",
+      "ar": "شمعة برائحة اللافندر الهادئة، لأجواء مريحة في نهاية اليوم."
+    },
+    "category": "jar",
+    "price": 170,
+    "images": [
+      "/images/products/lavender-sleepy-time-1.webp"
+    ],
+    "colors": [],
+    "scents": [
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        }
+      }
+    ],
+    "dimensions": "7 x 8 cm",
+    "weight": "220 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-09-20"
+  },
+  {
+    "id": "p14",
+    "slug": "coffee-break-jar",
+    "name": {
+      "en": "Coffee Break Candle",
+      "ar": "شمعة القهوة"
+    },
+    "description": {
+      "en": "A coffee-inspired scented candle for coffee lovers and cozy corners. A little café feeling at home.",
+      "ar": "شمعة برائحة مستوحاة من القهوة، لمحبي القهوة والأجواء الدافئة ولمسة كافيه في البيت."
+    },
+    "category": "jar",
+    "price": 180,
+    "images": [
+      "/images/products/coffee-break-jar-1.webp"
+    ],
+    "colors": [],
+    "scents": [
+      {
+        "id": "coffee",
+        "name": {
+          "en": "Coffee",
+          "ar": "قهوة"
+        }
+      }
+    ],
+    "dimensions": "8 x 9 cm",
+    "weight": "260 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-09-25"
+  },
+  {
+    "id": "p15",
+    "slug": "cotton-cloud-jar",
+    "name": {
+      "en": "Cotton Cloud Candle",
+      "ar": "شمعة القطن النظيف"
+    },
+    "description": {
+      "en": "A clean, soft cotton-inspired scent in a simple jar that fits effortlessly into any room.",
+      "ar": "رائحة ناعمة مستوحاة من القطن النظيف في برطمان بسيط يناسب أي غرفة."
+    },
+    "category": "jar",
+    "price": 165,
+    "images": [
+      "/images/products/cotton-cloud-jar-1.webp"
+    ],
+    "colors": [],
+    "scents": [
+      {
+        "id": "cotton",
+        "name": {
+          "en": "Fresh Cotton",
+          "ar": "قطن نظيف"
+        }
+      }
+    ],
+    "dimensions": "7 x 8 cm",
+    "weight": "220 g",
+    "inStock": false,
+    "featured": false,
+    "isNew": true,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "p16",
+    "slug": "bubble-pop-candle",
+    "name": {
+      "en": "Bubble Pop Candle",
+      "ar": "شمعة بابل"
+    },
+    "description": {
+      "en": "A fun bubble-shaped candle that adds a playful sculptural touch to desks, shelves, and gift boxes.",
+      "ar": "شمعة بتصميم الفقاعات المميز، تضيف لمسة مرحة للمكاتب والرفوف وبوكسات الهدايا."
+    },
+    "category": "bubble",
+    "price": 95,
+    "images": [
+      "/images/products/bubble-pop-candle-1.webp"
+    ],
     "colors": [
-      { "id": "candy", "name": { "en": "Candy Pink", "ar": "وردي" }, "hex": "#FFB6C5" },
-      { "id": "butter", "name": { "en": "Butter Yellow", "ar": "أصفر" }, "hex": "#FFF0C9" }
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      }
     ],
     "scents": [],
-    "dimensions": "7 x 7 cm", "weight": "100 g",
-    "inStock": false, "featured": false, "isNew": true,
-    "customizable": false, "supportsName": false, "createdAt": "2026-11-20"
+    "dimensions": "7 x 7 cm",
+    "weight": "100 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-12"
   },
   {
-    "id": "p5", "slug": "sample-custom-candle",
-    "name": { "en": "[SAMPLE] Custom Name Candle", "ar": "[عينة] شمعة بالاسم" },
-    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
-    "category": "customized", "price": 130,
-    "images": ["/images/placeholder.svg"],
-    "colors": [
-      { "id": "lavender", "name": { "en": "Lavender", "ar": "لافندر" }, "hex": "#C9B6F5" },
-      { "id": "pink", "name": { "en": "Pink", "ar": "وردي" }, "hex": "#FFB6C5" }
+    "id": "p17",
+    "slug": "mini-bubble-duo",
+    "name": {
+      "en": "Mini Bubble Duo",
+      "ar": "طقم بابل ميني"
+    },
+    "description": {
+      "en": "Two mini bubble candles in a cute matching set. Pick your favorite color combination.",
+      "ar": "طقم مكون من شمعتين بابل ميني بألوان متناسقة، اختاري التوليفة المفضلة لديكِ."
+    },
+    "category": "bubble",
+    "price": 145,
+    "images": [
+      "/images/products/mini-bubble-duo-1.webp"
     ],
-    "scents": [{ "id": "vanilla", "name": { "en": "Vanilla", "ar": "فانيليا" } }],
-    "dimensions": "8 x 8 cm", "weight": "150 g",
-    "inStock": true, "featured": false, "isNew": false,
-    "customizable": true, "supportsName": true, "createdAt": "2026-10-20"
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "8 x 8 cm",
+    "weight": "150 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-11-14"
   },
   {
-    "id": "p6", "slug": "sample-gift-box",
-    "name": { "en": "[SAMPLE] Happy Gift Box", "ar": "[عينة] بوكس هدية" },
-    "description": { "en": "Sample description. Replace with real product details.", "ar": "وصف تجريبي. استبدليه بتفاصيل المنتج الحقيقية." },
-    "category": "gift-box", "price": 250,
-    "images": ["/images/placeholder.svg"],
-    "colors": [
-      { "id": "mint", "name": { "en": "Mint", "ar": "نعناعي" }, "hex": "#BCE8D2" },
-      { "id": "peach", "name": { "en": "Peach", "ar": "خوخي" }, "hex": "#FFAD91" }
+    "id": "p18",
+    "slug": "rainbow-bubble-candle",
+    "name": {
+      "en": "Rainbow Bubble Candle",
+      "ar": "شمعة بابل قوس قزح"
+    },
+    "description": {
+      "en": "A colorful take on the classic bubble candle, designed to brighten up your decor.",
+      "ar": "تصميم ملون من شمعة البابل الكلاسيكية، ليضيف البهجة لديكورك."
+    },
+    "category": "bubble",
+    "price": 115,
+    "images": [
+      "/images/products/rainbow-bubble-candle-1.webp"
     ],
-    "scents": [{ "id": "vanilla", "name": { "en": "Vanilla", "ar": "فانيليا" } }],
-    "dimensions": "20 x 15 x 10 cm", "weight": "500 g",
-    "inStock": true, "featured": true, "isNew": true,
-    "customizable": true, "supportsName": false, "createdAt": "2026-11-18"
+    "colors": [
+      {
+        "id": "rainbow",
+        "name": {
+          "en": "Rainbow",
+          "ar": "قوس قزح"
+        },
+        "hex": "#F3A6B8"
+      },
+      {
+        "id": "pastel",
+        "name": {
+          "en": "Pastel Mix",
+          "ar": "مزيج باستيل"
+        },
+        "hex": "#D9C8EF"
+      }
+    ],
+    "scents": [],
+    "dimensions": "7 x 7 cm",
+    "weight": "110 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-11-19"
+  },
+  {
+    "id": "p19",
+    "slug": "large-bubble-statement",
+    "name": {
+      "en": "Big Bubble Candle",
+      "ar": "شمعة بابل كبيرة"
+    },
+    "description": {
+      "en": "A larger bubble candle that makes a bold decorative accent on a coffee table or shelf.",
+      "ar": "شمعة بابل بحجم أكبر لتكون قطعة ديكور واضحة ومميزة على طاولة القهوة أو الرف."
+    },
+    "category": "bubble",
+    "price": 155,
+    "images": [
+      "/images/products/large-bubble-statement-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      },
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      }
+    ],
+    "scents": [],
+    "dimensions": "9 x 9 cm",
+    "weight": "180 g",
+    "inStock": false,
+    "featured": false,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-28"
+  },
+  {
+    "id": "p20",
+    "slug": "heart-bubble-candle",
+    "name": {
+      "en": "Heart Bubble Candle",
+      "ar": "شمعة قلب بابل"
+    },
+    "description": {
+      "en": "A sweet heart-inspired bubble design that makes a thoughtful little gift for someone special.",
+      "ar": "تصميم بابل مستوحى من القلب، هدية بسيطة ولطيفة لشخص مميز."
+    },
+    "category": "bubble",
+    "price": 110,
+    "images": [
+      "/images/products/heart-bubble-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "red",
+        "name": {
+          "en": "Red",
+          "ar": "أحمر"
+        },
+        "hex": "#E86B75"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      }
+    ],
+    "scents": [],
+    "dimensions": "7 x 7 cm",
+    "weight": "105 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-30"
+  },
+  {
+    "id": "p21",
+    "slug": "name-it-candle",
+    "name": {
+      "en": "Name It Candle",
+      "ar": "شمعة باسمك"
+    },
+    "description": {
+      "en": "Make it personal with a name detail. Choose an available color and share the spelling in your order notes.",
+      "ar": "خلي شمعتك مميزة باسم تختاريه. اختاري لونًا متاحًا واكتبي الاسم المطلوب في ملاحظات الطلب."
+    },
+    "category": "customized",
+    "price": 145,
+    "images": [
+      "/images/products/name-it-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      }
+    ],
+    "scents": [
+      {
+        "id": "vanilla",
+        "name": {
+          "en": "Vanilla",
+          "ar": "فانيليا"
+        }
+      }
+    ],
+    "dimensions": "8 x 8 cm",
+    "weight": "150 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "customizable": true,
+    "supportsName": true,
+    "createdAt": "2026-10-20"
+  },
+  {
+    "id": "p22",
+    "slug": "birthday-message-candle",
+    "name": {
+      "en": "Birthday Message Candle",
+      "ar": "شمعة رسالة عيد الميلاد"
+    },
+    "description": {
+      "en": "A personalized candle for birthday gifting. Add a short message request and confirm the design on WhatsApp.",
+      "ar": "شمعة مخصصة لهدايا أعياد الميلاد. أضيفي طلب الرسالة القصيرة واتفقي على التصميم عبر واتساب."
+    },
+    "category": "customized",
+    "price": 160,
+    "images": [
+      "/images/products/birthday-message-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "peach",
+        "name": {
+          "en": "Peach",
+          "ar": "خوخي"
+        },
+        "hex": "#FFAD91"
+      }
+    ],
+    "scents": [
+      {
+        "id": "vanilla",
+        "name": {
+          "en": "Vanilla",
+          "ar": "فانيليا"
+        }
+      }
+    ],
+    "dimensions": "8 x 9 cm",
+    "weight": "160 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "customizable": true,
+    "supportsName": false,
+    "createdAt": "2026-11-16"
+  },
+  {
+    "id": "p23",
+    "slug": "pick-your-colors-set",
+    "name": {
+      "en": "Pick Your Colors Set",
+      "ar": "طقم بألوانك"
+    },
+    "description": {
+      "en": "Choose a color combination for a coordinated mini candle set. Final availability is confirmed before making.",
+      "ar": "اختاري توليفة الألوان لطقم شموع صغير متناسق، ويتم تأكيد توافر الألوان قبل التجهيز."
+    },
+    "category": "customized",
+    "price": 210,
+    "images": [
+      "/images/products/pick-your-colors-set-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      },
+      {
+        "id": "peach",
+        "name": {
+          "en": "Peach",
+          "ar": "خوخي"
+        },
+        "hex": "#FFAD91"
+      }
+    ],
+    "scents": [],
+    "dimensions": "12 x 10 cm",
+    "weight": "230 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "customizable": true,
+    "supportsName": false,
+    "createdAt": "2026-10-25"
+  },
+  {
+    "id": "p24",
+    "slug": "initial-heart-candle",
+    "name": {
+      "en": "Initial Heart Candle",
+      "ar": "شمعة حرفك"
+    },
+    "description": {
+      "en": "A heart-shaped candle with a personalized initial request, perfect for a thoughtful keepsake.",
+      "ar": "شمعة على شكل قلب مع إمكانية طلب حرف مخصص، لتكون تذكارًا بسيطًا ومميزًا."
+    },
+    "category": "customized",
+    "price": 135,
+    "images": [
+      "/images/products/initial-heart-candle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "red",
+        "name": {
+          "en": "Red",
+          "ar": "أحمر"
+        },
+        "hex": "#E86B75"
+      },
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      }
+    ],
+    "scents": [
+      {
+        "id": "rose",
+        "name": {
+          "en": "Rose",
+          "ar": "ورد"
+        }
+      }
+    ],
+    "dimensions": "7 x 7 cm",
+    "weight": "120 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "customizable": true,
+    "supportsName": true,
+    "createdAt": "2026-11-02"
+  },
+  {
+    "id": "p25",
+    "slug": "little-happy-box",
+    "name": {
+      "en": "Little Happy Gift Box",
+      "ar": "بوكس السعادة الصغير"
+    },
+    "description": {
+      "en": "A cheerful gift set with a mini decorative candle and a sweet finishing touch. Packaging details may vary.",
+      "ar": "بوكس هدية مبهج يحتوي على شمعة ديكور صغيرة ولمسات تغليف لطيفة. قد تختلف تفاصيل المحتويات حسب المتاح."
+    },
+    "category": "gift-box",
+    "price": 260,
+    "images": [
+      "/images/products/little-happy-box-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      }
+    ],
+    "scents": [
+      {
+        "id": "vanilla",
+        "name": {
+          "en": "Vanilla",
+          "ar": "فانيليا"
+        }
+      }
+    ],
+    "dimensions": "18 x 14 x 8 cm",
+    "weight": "400 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": true,
+    "supportsName": false,
+    "createdAt": "2026-11-18"
+  },
+  {
+    "id": "p26",
+    "slug": "bestie-gift-box",
+    "name": {
+      "en": "Bestie Gift Box",
+      "ar": "بوكس البيست فريند"
+    },
+    "description": {
+      "en": "A cute little surprise for your bestie, with a pair of candles and gift-ready packaging.",
+      "ar": "مفاجأة لطيفة لصاحبتك، تحتوي على شمعتين وتغليف جاهز للإهداء."
+    },
+    "category": "gift-box",
+    "price": 320,
+    "images": [
+      "/images/products/bestie-gift-box-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      },
+      {
+        "id": "peach",
+        "name": {
+          "en": "Peach",
+          "ar": "خوخي"
+        },
+        "hex": "#FFAD91"
+      }
+    ],
+    "scents": [
+      {
+        "id": "strawberry",
+        "name": {
+          "en": "Strawberry",
+          "ar": "فراولة"
+        }
+      }
+    ],
+    "dimensions": "20 x 16 x 9 cm",
+    "weight": "520 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "customizable": true,
+    "supportsName": false,
+    "createdAt": "2026-11-10"
+  },
+  {
+    "id": "p27",
+    "slug": "cozy-evening-box",
+    "name": {
+      "en": "Cozy Evening Box",
+      "ar": "بوكس الأمسية الهادئة"
+    },
+    "description": {
+      "en": "A cozy gift combination featuring a scented jar candle and a small decorative accent.",
+      "ar": "توليفة هادئة للإهداء، تضم شمعة برطمان معطرة وقطعة ديكور صغيرة."
+    },
+    "category": "gift-box",
+    "price": 350,
+    "images": [
+      "/images/products/cozy-evening-box-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "ivory",
+        "name": {
+          "en": "Ivory",
+          "ar": "عاجي"
+        },
+        "hex": "#F5EEE5"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      },
+      {
+        "id": "peach",
+        "name": {
+          "en": "Peach",
+          "ar": "خوخي"
+        },
+        "hex": "#FFAD91"
+      }
+    ],
+    "scents": [
+      {
+        "id": "vanilla",
+        "name": {
+          "en": "Vanilla",
+          "ar": "فانيليا"
+        }
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        }
+      }
+    ],
+    "dimensions": "22 x 16 x 10 cm",
+    "weight": "600 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-11-23"
+  },
+  {
+    "id": "p28",
+    "slug": "birthday-surprise-box",
+    "name": {
+      "en": "Birthday Surprise Box",
+      "ar": "بوكس مفاجأة عيد الميلاد"
+    },
+    "description": {
+      "en": "A birthday-ready candle gift set. Add the recipient's name or a short note through customization requests.",
+      "ar": "بوكس شموع جاهز لعيد الميلاد. يمكن طلب إضافة اسم المستلم أو رسالة قصيرة حسب إمكانية التخصيص."
+    },
+    "category": "gift-box",
+    "price": 390,
+    "images": [
+      "/images/products/birthday-surprise-box-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "lavender",
+        "name": {
+          "en": "Lavender",
+          "ar": "لافندر"
+        },
+        "hex": "#C9B6F5"
+      }
+    ],
+    "scents": [
+      {
+        "id": "vanilla",
+        "name": {
+          "en": "Vanilla",
+          "ar": "فانيليا"
+        }
+      }
+    ],
+    "dimensions": "24 x 18 x 10 cm",
+    "weight": "700 g",
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "customizable": true,
+    "supportsName": true,
+    "createdAt": "2026-11-25"
+  },
+  {
+    "id": "p29",
+    "slug": "mini-treat-box",
+    "name": {
+      "en": "Mini Treat Box",
+      "ar": "بوكس ميني"
+    },
+    "description": {
+      "en": "A budget-friendly mini gift with two small candle pieces, packed for a sweet surprise.",
+      "ar": "هدية اقتصادية صغيرة تحتوي على قطعتين من الشموع بحجم ميني، بتغليف لطيف للمفاجآت البسيطة."
+    },
+    "category": "gift-box",
+    "price": 190,
+    "images": [
+      "/images/products/mini-treat-box-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "pink",
+        "name": {
+          "en": "Pink",
+          "ar": "وردي"
+        },
+        "hex": "#FFB6C5"
+      },
+      {
+        "id": "yellow",
+        "name": {
+          "en": "Butter Yellow",
+          "ar": "أصفر زبدي"
+        },
+        "hex": "#FFF0C9"
+      },
+      {
+        "id": "mint",
+        "name": {
+          "en": "Mint",
+          "ar": "نعناعي"
+        },
+        "hex": "#BCE8D2"
+      }
+    ],
+    "scents": [],
+    "dimensions": "15 x 12 x 7 cm",
+    "weight": "280 g",
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "customizable": false,
+    "supportsName": false,
+    "createdAt": "2026-10-18"
+  },
+  {
+    "id": "p30",
+    "slug": "celebration-candle-bundle",
+    "name": {
+      "en": "Celebration Candle Bundle",
+      "ar": "طقم احتفال"
+    },
+    "description": {
+      "en": "A colorful bundle for celebrations and gifting, combining a selection of decorative candle styles.",
+      "ar": "مجموعة شموع ملونة للمناسبات والهدايا، تجمع بين أكثر من تصميم ديكوري."
+    },
+    "category": "gift-box",
+    "price": 420,
+    "images": [
+      "/images/products/celebration-candle-bundle-1.webp"
+    ],
+    "colors": [
+      {
+        "id": "rainbow",
+        "name": {
+          "en": "Rainbow",
+          "ar": "قوس قزح"
+        },
+        "hex": "#F3A6B8"
+      },
+      {
+        "id": "pastel",
+        "name": {
+          "en": "Pastel Mix",
+          "ar": "مزيج باستيل"
+        },
+        "hex": "#D9C8EF"
+      }
+    ],
+    "scents": [
+      {
+        "id": "vanilla",
+        "name": {
+          "en": "Vanilla",
+          "ar": "فانيليا"
+        }
+      }
+    ],
+    "dimensions": "25 x 20 x 12 cm",
+    "weight": "800 g",
+    "inStock": false,
+    "featured": false,
+    "isNew": false,
+    "customizable": true,
+    "supportsName": false,
+    "createdAt": "2026-10-31"
   }
 ]

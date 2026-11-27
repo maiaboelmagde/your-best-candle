@@ -1,10 +1,11 @@
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import PlaceholderPage from './components/PlaceholderPage'
+import Shop from './pages/Shop'
 
 const routes = [
   { path: '/', title: 'pages.home' },
-  { path: '/shop', title: 'pages.shop' },
+  { path: '/shop', element: <Shop /> },
   { path: '/products/:slug', title: 'pages.product' },
   { path: '/gifts', title: 'pages.gifts' },
   { path: '/customize', title: 'pages.customize' },
@@ -24,7 +25,7 @@ export default function App() {
     <Routes>
       <Route element={<Layout />}>
         {routes.map((r) => (
-          <Route key={r.path} path={r.path} element={<PlaceholderPage titleKey={r.title} />} />
+          <Route key={r.path} path={r.path} element={r.title?<PlaceholderPage titleKey={r.title} />: r.element} />
         ))}
       </Route>
     </Routes>

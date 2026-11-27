@@ -1,3 +1,4 @@
+//TODO:
 // All data access goes through this file. 
 //Components never import the JSON directly. When a REST API arrives later, only this file changes.
 import productsData from '../data/products.json'
