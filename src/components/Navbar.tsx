@@ -3,6 +3,7 @@ import { Link, NavLink } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Flame, Menu, ShoppingBag, X } from 'lucide-react'
 import { siteConfig } from '../config/site'
+import { useCart } from '../features/cart/cartContext'
 
 const links = [
     { to: '/', key: 'home' },
@@ -16,7 +17,7 @@ const links = [
 export default function Navbar() {
     const { t, i18n } = useTranslation()
     const [open, setOpen] = useState(false)
-    const cartCount = 0 // wired to the cart context in phase 5
+    const { itemCount: cartCount } = useCart()
 
     const toggleLang = () =>
         i18n.changeLanguage(i18n.language === 'ar' ? 'en' : 'ar')

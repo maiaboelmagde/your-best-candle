@@ -1,8 +1,6 @@
 import { Minus, Plus } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-
-const MIN = 1
-const MAX = 10
+import { MAX_QTY as MAX, MIN_QTY as MIN } from '../../cart/cartUtils'
 
 interface Props {
     value: number

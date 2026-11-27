@@ -80,5 +80,23 @@
         "customizeLink": "خصصيه الآن",
         "related": "منتجات قد تعجبك",
         "notFound": "المنتج غير موجود"
+    },
+    "cart": {
+        "title": "السلة",
+        "empty": "السلة فارغة",
+        "emptyBody": "ابدئي باختيار شمعتك المفضلة.",
+        "continue": "متابعة التسوق",
+        "remove": "حذف من السلة",
+        "color": "اللون",
+        "scent": "الرائحة",
+        "customName": "الاسم",
+        "notes": "ملاحظات",
+        "summary": "ملخص الطلب",
+        "items": "عدد القطع: {{total}}",
+        "subtotal": "المجموع الفرعي",
+        "delivery": "التوصيل",
+        "deliveryAtCheckout": "يُحسب عند إتمام الطلب",
+        "checkout": "إتمام الطلب",
+        "minOrder": "الحد الأدنى للطلب هو {{amount}}"
     }
 }

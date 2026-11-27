@@ -17,6 +17,7 @@ import {
 import { useLocalized } from '../hooks/useLocalized'
 import { useFormatPrice } from '../hooks/useFormatPrice'
 import { usePageTitle } from '../hooks/usePageTitle'
+import { useCart } from '../features/cart/cartContext'
 
 function ProductView({ product }: { product: Product }) {
   const { t } = useTranslation()
@@ -28,15 +29,20 @@ function ProductView({ product }: { product: Product }) {
   const [quantity, setQuantity] = useState(1)
   const [added, setAdded] = useState(false)
 
+  const { addItem } = useCart();
+
   usePageTitle(`${l(product.name)} | ${siteConfig.brandName}`)
 
   const category = getCategories().find((c) => c.id === product.category)
   const related = getRelatedProducts(product)
 
   const handleAdd = () => {
-    //TODO:
-    // Phase 5: this will call the cart context with
-    // { product, colorId, scentId, quantity }
+    addItem({
+      product,
+      quantity,
+      colorId: colorId || undefined,
+      scentId: scentId || undefined,
+    })
     setAdded(true)
     window.setTimeout(() => setAdded(false), 2000)
   }

@@ -80,5 +80,23 @@
         "customizeLink": "Customize it now",
         "related": "You may also like",
         "notFound": "Product not found"
+    },
+    "cart": {
+        "title": "Cart",
+        "empty": "Your cart is empty",
+        "emptyBody": "Start by choosing your favorite candle.",
+        "continue": "Continue shopping",
+        "remove": "Remove from cart",
+        "color": "Color",
+        "scent": "Scent",
+        "customName": "Name",
+        "notes": "Notes",
+        "summary": "Order summary",
+        "items": "{{total}} items",
+        "subtotal": "Subtotal",
+        "delivery": "Delivery",
+        "deliveryAtCheckout": "Calculated at checkout",
+        "checkout": "Checkout",
+        "minOrder": "Minimum order is {{amount}}"
     }
 }
