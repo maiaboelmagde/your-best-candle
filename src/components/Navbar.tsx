@@ -22,26 +22,24 @@ export default function Navbar() {
     i18n.changeLanguage(i18n.language === 'ar' ? 'en' : 'ar')
 
   const linkClass = ({ isActive }: { isActive: boolean }) =>
-    `rounded-full px-4 py-2 text-sm font-medium transition-colors ${
-      isActive ? 'bg-plum text-butter' : 'hover:bg-candy/50'
+    `relative py-1 text-lg tracking-wide transition-colors duration-300 hover:text-accent ${
+      isActive
+        ? 'text-accent after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:bg-accent'
+        : ''
     }`
 
   return (
-    <header className="sticky top-0 z-40 border-b border-plum/10 bg-butter/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-gold bg-cream/95 backdrop-blur">
       <nav
         className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3"
         aria-label="Main"
       >
         <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-candy">
-            <Flame size={20} />
-          </span>
-          <span className="font-heading-en text-xl font-semibold">
-            {siteConfig.brandName}
-          </span>
+          <Flame size={18} className="text-accent" aria-hidden="true" />
+          <span className="font-heading-en text-2xl">{siteConfig.brandName}</span>
         </Link>
 
-        <ul className="hidden items-center gap-1 lg:flex">
+        <ul className="hidden items-center gap-7 lg:flex">
           {links.map((l) => (
             <li key={l.to}>
               <NavLink to={l.to} end={l.to === '/'} className={linkClass}>
@@ -51,29 +49,30 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
           <button
             onClick={toggleLang}
-            className="rounded-full border border-plum/20 px-3 py-1.5 text-sm font-medium hover:bg-lavender/40"
+            className="rounded-sm border border-brown/30 px-3 py-1.5 text-sm transition-colors duration-300 hover:border-accent hover:text-accent"
           >
             {t('nav.switchLang')}
           </button>
 
           <Link
+          title="Cart"
             to="/cart"
             aria-label={t('nav.cart')}
-            className="relative grid h-10 w-10 place-items-center rounded-full bg-peach"
+            className="relative grid h-10 w-10 place-items-center transition-colors duration-300 hover:text-accent"
           >
             <ShoppingBag size={20} />
             {cartCount > 0 && (
-              <span className="absolute -end-1 -top-1 grid h-5 min-w-5 place-items-center rounded-full bg-plum px-1 text-xs text-butter">
+              <span className="absolute -end-0.5 -top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1 text-xs text-cream">
                 {cartCount}
               </span>
             )}
           </Link>
 
           <button
-            className="grid h-10 w-10 place-items-center rounded-full lg:hidden"
+            className="grid h-10 w-10 place-items-center lg:hidden"
             onClick={() => setOpen((o) => !o)}
             aria-label={t('nav.menu')}
             aria-expanded={open}
@@ -84,7 +83,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <ul className="flex flex-col gap-1 border-t border-plum/10 px-4 py-3 lg:hidden">
+        <ul className="flex flex-col gap-3 border-t border-gold px-4 py-4 lg:hidden">
           {links.map((l) => (
             <li key={l.to}>
               <NavLink

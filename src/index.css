@@ -1,25 +1,64 @@
 @import "tailwindcss";
 
 @theme {
-  --color-butter: #FFF0C9;
-  --color-candy: #FFB6C5;
-  --color-lavender: #C9B6F5;
-  --color-mint: #BCE8D2;
-  --color-peach: #FFAD91;
-  --color-plum: #49334F;
+  --color-ivory: #E9DDCC;
+  --color-cream: #F5EEE5;
+  --color-clay: #B88C70;
+  --color-brown: #604638;
+  --color-gold: #C2A15F;
+  --color-accent: #2F6B57;
+  --color-accent-deep: #265A48;
+  --color-accent-soft: #D9DCD1;
 
-  --font-heading-en: "Fredoka", sans-serif;
-  --font-body-en: "Poppins", sans-serif;
-  --font-heading-ar: "Cairo", sans-serif;
+  --font-heading-en: "Cormorant Garamond", Georgia, serif;
+  --font-body-en: "Jost", sans-serif;
+  --font-heading-ar: "Amiri", serif;
   --font-body-ar: "Tajawal", sans-serif;
+
+  --animate-fade-up: fade-up 0.8s ease both;
+  --animate-flicker: flicker 2.4s ease-in-out infinite;
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes flicker {
+    0%, 100% { transform: scale(1, 1) rotate(0); }
+    30% { transform: scale(0.93, 1.07) rotate(-2deg); }
+    60% { transform: scale(1.04, 0.97) rotate(2deg); }
+  }
 }
 
 body {
-  background-color: var(--color-butter);
-  color: var(--color-plum);
+  background-color: var(--color-cream);
+  color: var(--color-brown);
   font-family: var(--font-body-en);
 }
 
 html[dir="rtl"] body { font-family: var(--font-body-ar); }
-html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 { font-family: var(--font-heading-ar); }
-html[dir="ltr"] h1, html[dir="ltr"] h2, html[dir="ltr"] h3 { font-family: var(--font-heading-en); }
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 {
+  font-family: var(--font-heading-ar);
+  font-weight: 400;
+}
+html[dir="ltr"] h1, html[dir="ltr"] h2, html[dir="ltr"] h3 {
+  font-family: var(--font-heading-en);
+  font-weight: 500;
+}
+
+::selection { background: var(--color-accent); color: var(--color-cream); }
+
+@layer components {
+  .btn-primary {
+    @apply inline-block bg-accent px-6 py-3 text-sm tracking-wide text-cream transition-colors duration-300 hover:bg-accent-deep;
+  }
+  .btn-ghost {
+    @apply inline-block border-b border-gold pb-0.5 text-sm transition-colors duration-300 hover:text-accent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
