@@ -2,11 +2,12 @@ import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import PlaceholderPage from './components/PlaceholderPage'
 import Shop from './pages/Shop'
+import ProductDetails from './pages/ProductDetails'
 
 const routes = [
   { path: '/', title: 'pages.home' },
   { path: '/shop', element: <Shop /> },
-  { path: '/products/:slug', title: 'pages.product' },
+  { path: '/products/:slug', element: <ProductDetails /> },
   { path: '/gifts', title: 'pages.gifts' },
   { path: '/customize', title: 'pages.customize' },
   { path: '/cart', title: 'pages.cart' },

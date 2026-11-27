@@ -21,7 +21,9 @@ export const getFeaturedProducts = () => products.filter((p) => p.featured)
 
 export const getNewProducts = () => products.filter((p) => p.isNew)
 
-export const getRelatedProducts = (product: Product, limit = 4) =>
-  products
-    .filter((p) => p.category === product.category && p.id !== product.id)
-    .slice(0, limit)
+export const getRelatedProducts = (product: Product, limit = 4) => {
+  const others = products.filter((p) => p.id !== product.id)
+  const sameCategory = others.filter((p) => p.category === product.category)
+  const rest = others.filter((p) => p.category !== product.category)
+  return [...sameCategory, ...rest].slice(0, limit)
+}

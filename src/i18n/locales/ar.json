@@ -61,5 +61,24 @@
         "emptyTitle": "لا توجد منتجات مطابقة",
         "emptyBody": "جربي كلمة بحث مختلفة أو اختاري قسمًا آخر.",
         "clear": "مسح الفلاتر"
+    },
+    "product": {
+        "backToShop": "العودة للمتجر",
+        "color": "اللون",
+        "scent": "الرائحة",
+        "quantity": "الكمية",
+        "increase": "زيادة الكمية",
+        "decrease": "تقليل الكمية",
+        "inStock": "متوفر",
+        "outOfStock": "غير متاح حاليًا",
+        "addToCart": "أضيفي للسلة",
+        "added": "تمت الإضافة",
+        "details": "التفاصيل",
+        "dimensions": "الأبعاد",
+        "weight": "الوزن",
+        "customizable": "هذا المنتج قابل للتخصيص.",
+        "customizeLink": "خصصيه الآن",
+        "related": "منتجات قد تعجبك",
+        "notFound": "المنتج غير موجود"
     }
 }

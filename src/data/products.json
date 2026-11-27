@@ -13,7 +13,9 @@
     "category": "flower",
     "price": 95,
     "images": [
-      "/images/products/daisy-flower-candle-1.webp"
+      "/images/products/daisy-flower-candle-1.webp",
+      "/images/placeholder/candle-placeholder.png",
+      "/images/placeholder/candle-placeholder.png"
     ],
     "colors": [
       {

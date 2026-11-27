@@ -61,5 +61,24 @@
         "emptyTitle": "No matching products",
         "emptyBody": "Try a different search or pick another category.",
         "clear": "Clear filters"
+    },
+    "product": {
+        "backToShop": "Back to shop",
+        "color": "Color",
+        "scent": "Scent",
+        "quantity": "Quantity",
+        "increase": "Increase quantity",
+        "decrease": "Decrease quantity",
+        "inStock": "In stock",
+        "outOfStock": "Currently unavailable",
+        "addToCart": "Add to cart",
+        "added": "Added",
+        "details": "Details",
+        "dimensions": "Dimensions",
+        "weight": "Weight",
+        "customizable": "This product can be customized.",
+        "customizeLink": "Customize it now",
+        "related": "You may also like",
+        "notFound": "Product not found"
     }
 }
