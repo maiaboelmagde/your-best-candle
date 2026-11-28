@@ -59,7 +59,7 @@ export default function Cart() {
           </dl>
 
           {belowMinimum && (
-            <p role="alert" className="text-sm text-accent">
+            <p role="alert" className="text-sm text-danger">
               {t('cart.minOrder', { amount: formatPrice(siteConfig.minimumOrder) })}
             </p>
           )}

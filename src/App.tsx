@@ -4,6 +4,7 @@ import PlaceholderPage from './components/PlaceholderPage'
 import Shop from './pages/Shop'
 import ProductDetails from './pages/ProductDetails'
 import Cart from './pages/Cart'
+import Checkout from './pages/Checkout'
 
 const routes = [
   { path: '/', title: 'pages.home' },
@@ -12,7 +13,7 @@ const routes = [
   { path: '/gifts', title: 'pages.gifts' },
   { path: '/customize', title: 'pages.customize' },
   { path: '/cart', element: <Cart /> },
-  { path: '/checkout', title: 'pages.checkout' },
+  { path: '/checkout', element: <Checkout /> },
   { path: '/about', title: 'pages.about' },
   { path: '/contact', title: 'pages.contact' },
   { path: '/faq', title: 'pages.faq' },

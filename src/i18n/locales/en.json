@@ -98,5 +98,41 @@
         "deliveryAtCheckout": "Calculated at checkout",
         "checkout": "Checkout",
         "minOrder": "Minimum order is {{amount}}"
+    },
+    "checkout": {
+        "title": "Checkout",
+        "subtitle": "Fill in your details and we'll prepare your order message to send on WhatsApp.",
+        "customerDetails": "Delivery details",
+        "fullName": "Full name",
+        "phone": "Phone number",
+        "phoneHint": "Example: 01012345678",
+        "deliveryArea": "Delivery area",
+        "chooseArea": "Choose your area",
+        "governorate": "Governorate",
+        "city": "City / Area",
+        "address": "Detailed address",
+        "addressHint": "Street, building number, landmark...",
+        "notes": "Additional notes (optional)",
+        "submit": "Send order via WhatsApp",
+        "orderSummary": "Order summary",
+        "editCart": "Edit cart",
+        "free": "Free",
+        "chooseAreaForFee": "Choose an area to calculate the fee",
+        "total": "Total",
+        "notice": "Your order is not confirmed until the shop owner replies to you on WhatsApp.",
+        "readyTitle": "Your order message is ready",
+        "readyBody": "Tap the button to open WhatsApp, then send the message yourself. The order is not confirmed until the shop replies.",
+        "openWhatsapp": "Open WhatsApp",
+        "backToEdit": "Edit details",
+        "sentClear": "I sent my order, clear cart",
+        "errors": {
+            "name": "Enter your full name (at least 3 characters)",
+            "phone": "Enter a valid Egyptian mobile number (e.g. 01012345678)",
+            "area": "Choose a delivery area",
+            "governorate": "Enter your governorate",
+            "city": "Enter your city or area",
+            "address": "Enter your detailed address (at least 10 characters)",
+            "notes": "Notes are too long (500 characters max)"
+        }
     }
 }

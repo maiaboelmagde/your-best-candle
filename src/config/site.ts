@@ -5,7 +5,7 @@ export const siteConfig = {
     ar: 'نوّر لحظاتك السعيدة الصغيرة.',
   },
   // PLACEHOLDERS: replace with the real business info
-  whatsappNumber: '201000000000', // international format, no + or spaces
+  whatsappNumber: '201064211098', // international format, no + or spaces
   instagramUrl: 'https://instagram.com/your_best_candle',
   facebookUrl: 'https://facebook.com/your.best.candle',
   location: { en: 'Tala, Menoufia, Egypt', ar: 'تلا، المنوفية، مصر' },
