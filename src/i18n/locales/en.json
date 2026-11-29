@@ -218,5 +218,113 @@
         "errors": {
             "name": "Enter the name to add (at least 2 characters)"
         }
+    },
+    "common": {
+        "currency": "EGP",
+        "backHome": "Back to home",
+        "notFoundBody": "The page you're looking for doesn't exist."
+    },
+    "info": {
+        "about": {
+            "title": "About",
+            "intro": "Your Best Candle is a handmade candle and gift brand from Tala, Menoufia.",
+            "sections": [
+                {
+                    "heading": "Our story",
+                    "body": [
+                        "We make handmade candles and gifts at friendly prices, to bring a little warmth and joy to every happy moment."
+                    ]
+                },
+                {
+                    "heading": "What we make",
+                    "body": [
+                        "Flower candles, decorative candles, scented jar candles, bubble candles, customized candles, and gift boxes."
+                    ]
+                },
+                {
+                    "heading": "How to order",
+                    "body": [
+                        "Choose your products and prepare your order on the site, then send it to us on WhatsApp. We'll contact you to confirm the order and arrange delivery."
+                    ]
+                }
+            ]
+        },
+        "candleCare": {
+            "title": "Candle care",
+            "intro": "General tips for safe use and a better experience with your candle.",
+            "sections": [
+                {
+                    "heading": "Before lighting",
+                    "list": true,
+                    "body": [
+                        "Place the candle on a stable, heat-resistant surface.",
+                        "Trim the wick to about 5 mm before each use."
+                    ]
+                },
+                {
+                    "heading": "While burning",
+                    "list": true,
+                    "body": [
+                        "Never leave a burning candle unattended.",
+                        "Keep it away from children, pets, curtains, and anything flammable.",
+                        "On the first burn, let the wax melt evenly across the surface."
+                    ]
+                },
+                {
+                    "heading": "After use",
+                    "list": true,
+                    "body": [
+                        "Put the candle out before less than about 1 cm of wax remains.",
+                        "Some decorative candles may need special instructions. Ask us on WhatsApp if unsure."
+                    ]
+                }
+            ]
+        },
+        "shipping": {
+            "title": "Shipping and delivery",
+            "intro": "Delivery fees depend on your area.",
+            "feesHeading": "Delivery fees",
+            "area": "Area",
+            "fee": "Fee",
+            "minOrder": "Minimum order: {{amount}}",
+            "sections": [
+                {
+                    "heading": "Delivery time",
+                    "body": [
+                        "We agree the delivery time and method with you on WhatsApp after your order is confirmed."
+                    ]
+                }
+            ]
+        },
+        "returns": {
+            "title": "Returns and exchanges",
+            "intro": "We care about you being happy with every order.",
+            "sections": [
+                {
+                    "heading": "If something is wrong",
+                    "body": [
+                        "Contact us on WhatsApp with a photo of the product and we'll look into it with you."
+                    ]
+                },
+                {
+                    "heading": "Customized products",
+                    "body": [
+                        "Terms may differ for customized products and will be explained when your order is confirmed."
+                    ]
+                }
+            ]
+        },
+        "contact": {
+            "title": "Contact us",
+            "intro": "Orders and questions are handled on WhatsApp, and you can follow us on social media.",
+            "whatsapp": "WhatsApp",
+            "instagram": "Instagram",
+            "facebook": "Facebook",
+            "location": "Our location"
+        },
+        "faq": {
+            "title": "FAQ",
+            "intro": "Quick answers to the most common questions."
+        }
     }
 }

@@ -1,7 +1,27 @@
 [
   {
     "id": "f1",
-    "question": { "en": "How do I place an order?", "ar": "إزاي أعمل طلب؟" },
-    "answer": { "en": "Add products to your cart, fill in your details, and send the order to us on WhatsApp.", "ar": "ضيفي المنتجات للسلة، املي بياناتك، وابعتي الطلب لينا على واتساب." }
+    "question": { "en": "How do I place an order?", "ar": "كيف أقدّم طلبًا؟" },
+    "answer": { "en": "Add products to your cart, fill in your details at checkout, and send the prepared order message to us on WhatsApp.", "ar": "أضيفي المنتجات إلى السلة، واملئي بياناتك في صفحة إتمام الطلب، ثم أرسلي رسالة الطلب الجاهزة إلينا عبر واتساب." }
+  },
+  {
+    "id": "f2",
+    "question": { "en": "Is my order confirmed automatically?", "ar": "هل يتم تأكيد الطلب تلقائيًا؟" },
+    "answer": { "en": "No. After you send your order on WhatsApp, the shop owner replies to confirm the details. The order is not confirmed before that.", "ar": "لا. بعد إرسال طلبك على واتساب تقوم صاحبة المحل بالرد عليك لتأكيد التفاصيل، ولا يُعتبر الطلب مؤكدًا قبل ذلك." }
+  },
+  {
+    "id": "f3",
+    "question": { "en": "Can I customize a candle?", "ar": "هل يمكنني تخصيص الشمعة؟" },
+    "answer": { "en": "Yes, for selected products, from the Customize page. Custom requests are subject to confirmation by the shop owner.", "ar": "نعم، لبعض المنتجات من صفحة التخصيص. طلبات التخصيص تخضع لتأكيد صاحبة المحل." }
+  },
+  {
+    "id": "f4",
+    "question": { "en": "Where do you deliver?", "ar": "إلى أين يتم التوصيل؟" },
+    "answer": { "en": "You can find the delivery areas and their fees on the Shipping page.", "ar": "تجدين مناطق التوصيل ورسومها في صفحة الشحن والتوصيل." }
+  },
+  {
+    "id": "f5",
+    "question": { "en": "How do I take care of my candle?", "ar": "كيف أعتني بالشمعة؟" },
+    "answer": { "en": "See the Candle care page for safe-use tips.", "ar": "تجدين نصائح الاستخدام الآمن في صفحة العناية بالشمعة." }
   }
 ]

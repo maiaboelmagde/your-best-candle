@@ -1,47 +1,38 @@
-import { Route, Routes, useLocation } from 'react-router-dom'
+import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
-import PlaceholderPage from './components/PlaceholderPage'
 import Shop from './pages/Shop'
 import ProductDetails from './pages/ProductDetails'
 import Cart from './pages/Cart'
 import Checkout from './pages/Checkout'
 import Home from './pages/Home'
-import { useEffect } from 'react'
 import Gifts from './pages/Gifts'
 import Customize from './pages/Customize'
-
-const routes = [
-  { path: '/', element: <Home /> },
-  { path: '/shop', element: <Shop /> },
-  { path: '/products/:slug', element: <ProductDetails /> },
-  { path: '/gifts', element: <Gifts /> },
-  { path: '/customize', element: <Customize /> },
-  { path: '/cart', element: <Cart /> },
-  { path: '/checkout', element: <Checkout /> },
-  { path: '/about', title: 'pages.about' },
-  { path: '/contact', title: 'pages.contact' },
-  { path: '/faq', title: 'pages.faq' },
-  { path: '/candle-care', title: 'pages.candleCare' },
-  { path: '/shipping', title: 'pages.shipping' },
-  { path: '/returns', title: 'pages.returns' },
-  { path: '*', title: 'pages.notFound' },
-]
+import About from './pages/About'
+import Contact from './pages/Contact'
+import FAQ from './pages/FAQ'
+import CandleCare from './pages/CandleCare'
+import Shipping from './pages/Shipping'
+import Returns from './pages/Returns'
+import NotFound from './pages/NotFound'
 
 export default function App() {
-  const pathName = useLocation().pathname;
-  useEffect(() => {
-    window.scrollTo({
-      top: 0, left: 0,
-      behavior: 'smooth'
-    })
-  }, [pathName]);
-
   return (
     <Routes>
       <Route element={<Layout />}>
-        {routes.map((r) => (
-          <Route key={r.path} path={r.path} element={r.title ? <PlaceholderPage titleKey={r.title} /> : r.element} />
-        ))}
+        <Route path="/" element={<Home />} />
+        <Route path="/shop" element={<Shop />} />
+        <Route path="/products/:slug" element={<ProductDetails />} />
+        <Route path="/gifts" element={<Gifts />} />
+        <Route path="/customize" element={<Customize />} />
+        <Route path="/cart" element={<Cart />} />
+        <Route path="/checkout" element={<Checkout />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/faq" element={<FAQ />} />
+        <Route path="/candle-care" element={<CandleCare />} />
+        <Route path="/shipping" element={<Shipping />} />
+        <Route path="/returns" element={<Returns />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
   )
