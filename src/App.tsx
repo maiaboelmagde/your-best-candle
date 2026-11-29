@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router-dom'
+import { Route, Routes, useLocation } from 'react-router-dom'
 import Layout from './components/Layout'
 import PlaceholderPage from './components/PlaceholderPage'
 import Shop from './pages/Shop'
@@ -6,9 +6,10 @@ import ProductDetails from './pages/ProductDetails'
 import Cart from './pages/Cart'
 import Checkout from './pages/Checkout'
 import Home from './pages/Home'
+import { useEffect } from 'react'
 
 const routes = [
-  { path: '/', element: <Home/> },
+  { path: '/', element: <Home /> },
   { path: '/shop', element: <Shop /> },
   { path: '/products/:slug', element: <ProductDetails /> },
   { path: '/gifts', title: 'pages.gifts' },
@@ -25,11 +26,19 @@ const routes = [
 ]
 
 export default function App() {
+  const pathName = useLocation().pathname;
+  useEffect(() => {
+    window.scrollTo({
+      top: 0, left: 0,
+      behavior: 'smooth'
+    })
+  }, [pathName]);
+  
   return (
     <Routes>
       <Route element={<Layout />}>
         {routes.map((r) => (
-          <Route key={r.path} path={r.path} element={r.title?<PlaceholderPage titleKey={r.title} />: r.element} />
+          <Route key={r.path} path={r.path} element={r.title ? <PlaceholderPage titleKey={r.title} /> : r.element} />
         ))}
       </Route>
     </Routes>
