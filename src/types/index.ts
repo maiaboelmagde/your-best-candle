@@ -65,3 +65,14 @@ export interface CartItem {
   customName?: string
   customNotes?: string
 }
+
+export interface Review {
+  id: string
+  name: string
+  text: LocalizedText
+}
+
+export interface SiteContent {
+  reviews: Review[]
+  instagramImages: string[]
+}

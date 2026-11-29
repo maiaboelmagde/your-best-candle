@@ -134,5 +134,60 @@
             "address": "Enter your detailed address (at least 10 characters)",
             "notes": "Notes are too long (500 characters max)"
         }
+    },
+    "home": {
+        "viewAll": "View all",
+        "hero": {
+            "label": "Small-batch handmade",
+            "titleStart": "Light up your little",
+            "titleAccent": "happy",
+            "titleEnd": "moments",
+            "body": "Hand-poured candles and gift boxes made to brighten everyday corners.",
+            "cta": "Shop the collection",
+            "ctaSecondary": "Customize a candle"
+        },
+        "categories": {
+            "title": "Shop by category"
+        },
+        "bestSellers": {
+            "title": "Best sellers"
+        },
+        "newArrivals": {
+            "title": "New arrivals"
+        },
+        "gifts": {
+            "label": "Gifts",
+            "title": "Gifts with a personal touch",
+            "body": "Choose a ready gift box, or customize a candle with a name and a color you love.",
+            "browse": "Browse gift boxes",
+            "customize": "Customize a candle"
+        },
+        "why": {
+            "title": "Why Your Best Candle?",
+            "handmade": {
+                "title": "Handmade",
+                "body": "Every candle is poured by hand with care."
+            },
+            "gifts": {
+                "title": "Gift ready",
+                "body": "Ready-made gift boxes for every occasion."
+            },
+            "custom": {
+                "title": "Made your way",
+                "body": "Names and colors to your taste, subject to the shop's confirmation."
+            },
+            "whatsapp": {
+                "title": "Easy WhatsApp ordering",
+                "body": "Prepare your order on the site and send it directly."
+            }
+        },
+        "reviews": {
+            "title": "Customer reviews"
+        },
+        "instagram": {
+            "title": "Follow us on Instagram",
+            "body": "See our latest creations and how they're made.",
+            "cta": "Visit our page"
+        }
     }
 }

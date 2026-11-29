@@ -1,8 +1,8 @@
 [
-  { "id": "flower", "slug": "flower", "name": { "en": "Flower Candles", "ar": "شموع الورد" }, "image": "/images/placeholder.png" },
-  { "id": "decorative", "slug": "decorative", "name": { "en": "Decorative Candles", "ar": "شموع ديكور" }, "image": "/images/placeholder.png" },
-  { "id": "jar", "slug": "jar", "name": { "en": "Scented Jar Candles", "ar": "شموع الجار المعطرة" }, "image": "/images/placeholder.png" },
-  { "id": "bubble", "slug": "bubble", "name": { "en": "Bubble Candles", "ar": "شموع الفقاعات" }, "image": "/images/placeholder.png" },
-  { "id": "customized", "slug": "customized", "name": { "en": "Customized Candles", "ar": "شموع مخصصة" }, "image": "/images/placeholder.png" },
-  { "id": "gift-box", "slug": "gift-box", "name": { "en": "Gift Boxes", "ar": "بوكسات الهدايا" }, "image": "/images/placeholder.png" }
+  { "id": "flower", "slug": "flower", "name": { "en": "Flower Candles", "ar": "شموع الورد" }, "image": "/images/candles/flower-candles.jpeg" },
+  { "id": "decorative", "slug": "decorative", "name": { "en": "Decorative Candles", "ar": "شموع ديكور" }, "image": "/images/candles/decorative-candles.jpeg" },
+  { "id": "jar", "slug": "jar", "name": { "en": "Scented Jar Candles", "ar": "شموع الجار المعطرة" }, "image": "/images/candles/scented-jar-candles.jpeg" },
+  { "id": "bubble", "slug": "bubble", "name": { "en": "Bubble Candles", "ar": "شموع الفقاعات" }, "image": "/images/candles/bubble-candles.jpg" },
+  { "id": "customized", "slug": "customized", "name": { "en": "Customized Candles", "ar": "شموع مخصصة" }, "image": "/images/candles/customized-candles.webp" },
+  { "id": "gift-box", "slug": "gift-box", "name": { "en": "Gift Boxes", "ar": "بوكسات الهدايا" }, "image": "/images/candles/gift-box.jpeg" }
 ]

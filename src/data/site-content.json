@@ -1,4 +1,13 @@
 {
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "r1",
+      "name": "Test",
+      "text": {
+        "en": "Lovely candle",
+        "ar": "شمعة جميلة"
+      }
+    }
+  ],
   "instagramImages": []
 }

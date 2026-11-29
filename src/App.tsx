@@ -5,9 +5,10 @@ import Shop from './pages/Shop'
 import ProductDetails from './pages/ProductDetails'
 import Cart from './pages/Cart'
 import Checkout from './pages/Checkout'
+import Home from './pages/Home'
 
 const routes = [
-  { path: '/', title: 'pages.home' },
+  { path: '/', element: <Home/> },
   { path: '/shop', element: <Shop /> },
   { path: '/products/:slug', element: <ProductDetails /> },
   { path: '/gifts', title: 'pages.gifts' },
