@@ -189,5 +189,34 @@
             "body": "See our latest creations and how they're made.",
             "cta": "Visit our page"
         }
+    },
+    "gifts": {
+        "title": "Gifts",
+        "subtitle": "Handmade gift boxes for every occasion.",
+        "empty": "No gift boxes are available right now.",
+        "customTitle": "Want a gift with your personal touch?",
+        "customBody": "Customize a candle with a name and a color you love, for a gift to remember.",
+        "customCta": "Customize a candle"
+    },
+    "customize": {
+        "title": "Customize your candle",
+        "subtitle": "Choose a product and color, then add a name or your own instructions.",
+        "notice": "Custom requests are subject to confirmation by the shop owner. We'll contact you on WhatsApp to confirm the details before preparing your order.",
+        "stepProduct": "Choose a product",
+        "stepOptions": "Color and scent",
+        "stepPersonalize": "Personalize",
+        "name": "Name to add",
+        "nameHint": "Write the name the way you want it to appear.",
+        "notes": "Customization instructions (optional)",
+        "notesHint": "Example: a soft script for the name, or a specific ribbon color.",
+        "summary": "Your customization",
+        "addToCart": "Add to cart",
+        "added": "Added to your cart",
+        "viewCart": "View cart",
+        "unavailable": "This product is currently unavailable.",
+        "noProducts": "No customizable products are available right now.",
+        "errors": {
+            "name": "Enter the name to add (at least 2 characters)"
+        }
     }
 }

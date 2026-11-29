@@ -7,13 +7,15 @@ import Cart from './pages/Cart'
 import Checkout from './pages/Checkout'
 import Home from './pages/Home'
 import { useEffect } from 'react'
+import Gifts from './pages/Gifts'
+import Customize from './pages/Customize'
 
 const routes = [
   { path: '/', element: <Home /> },
   { path: '/shop', element: <Shop /> },
   { path: '/products/:slug', element: <ProductDetails /> },
-  { path: '/gifts', title: 'pages.gifts' },
-  { path: '/customize', title: 'pages.customize' },
+  { path: '/gifts', element: <Gifts /> },
+  { path: '/customize', element: <Customize /> },
   { path: '/cart', element: <Cart /> },
   { path: '/checkout', element: <Checkout /> },
   { path: '/about', title: 'pages.about' },
@@ -33,7 +35,7 @@ export default function App() {
       behavior: 'smooth'
     })
   }, [pathName]);
-  
+
   return (
     <Routes>
       <Route element={<Layout />}>

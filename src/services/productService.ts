@@ -4,7 +4,7 @@
 import productsData from '../data/products.json'
 import categoriesData from '../data/categories.json'
 import faqsData from '../data/faqs.json'
-import type { Product, Category, FAQ } from '../types'
+import type { Product, Category, FAQ, CategoryId } from '../types'
 
 const products = productsData as Product[]
 const categories = categoriesData as Category[]
@@ -27,3 +27,8 @@ export const getRelatedProducts = (product: Product, limit = 4) => {
   const rest = others.filter((p) => p.category !== product.category)
   return [...sameCategory, ...rest].slice(0, limit)
 }
+
+export const getProductsByCategory = (id: CategoryId) =>
+  products.filter((p) => p.category === id)
+
+export const getCustomizableProducts = () => products.filter((p) => p.customizable)
